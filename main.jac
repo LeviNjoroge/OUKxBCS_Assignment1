@@ -53,3 +53,7 @@ impl RiddleGame.guess {
         print(give_feedback(self.answer, here.correct_answer));
     }
 }
+
+with entry {
+    RiddleGame(answer="Hello") spawn root;
+}
