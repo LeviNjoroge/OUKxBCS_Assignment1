@@ -45,7 +45,7 @@ impl RiddleGame.start {
 }
 
 # What happens when the player guesses
-:can:RiddleGame:guess {
+impl RiddleGame.guess {
     if self.answer.lower().strip() == here.correct_answer.lower().strip() {
         print("🎉 Correct! You solved the riddle!");
         disengage;
